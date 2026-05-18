@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">InternalFileDemo</string>
+    <string name="hello">File Operations Demo</string>
+    <string name="write_success">文件写入成功，写入长度：%1$d</string>
+    <string name="read_success">文件读取成功，文件长度：%1$d</string>
+    <string name="entry_hint">输入文件内容</string>
+    <string name="write_button">写入文件</string>
+    <string name="read_button">读取文件</string>
+    <string name="append_mode">追加模式</string>
+    <string name="display_area">文件内容显示区域</string>
+</resources>

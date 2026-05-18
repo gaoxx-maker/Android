@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<people>
+
+    <person
+        name="张三"
+        age="20"
+        height="175" />
+
+    <person
+        name="李四"
+        age="22"
+        height="180" />
+
+    <person
+        name="王五"
+        age="19"
+        height="168" />
+
+</people>
